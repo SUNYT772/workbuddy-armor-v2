@@ -9,7 +9,7 @@
 ---
 ## 技术指导
 
-Telegram:[@772521](https://t.me/ty772521) 
+Telegram:https://t.me/tykj6666
 QQ:2856150283
 QQ群:1106305314
 
@@ -94,7 +94,7 @@ workbuddy-armor/
 
 ## 技术
 
-Telegram:https://t.me/ty772521
+Telegram: https://t.me/tykj6666
 QQ群:1106305314
 QQ：2856180283
 
